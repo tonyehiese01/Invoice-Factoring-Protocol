@@ -208,7 +208,6 @@
         funded-amount: funding-amount
       })
     )
-    
     ;; Update platform stats
     (var-set total-volume-factored (+ (var-get total-volume-factored) funding-amount))
     
