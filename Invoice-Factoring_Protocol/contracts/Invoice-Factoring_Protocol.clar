@@ -300,7 +300,6 @@
     (ok true)
   )
 )
-
 ;; Mark invoice as defaulted (can be called by funder after due date)
 (define-public (mark-defaulted (invoice-id uint))
   (let
