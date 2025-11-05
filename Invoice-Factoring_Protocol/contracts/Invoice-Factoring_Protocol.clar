@@ -122,7 +122,6 @@
 )
 
 ;; Public Functions
-
 ;; Create a new invoice
 (define-public (create-invoice 
     (buyer principal)
